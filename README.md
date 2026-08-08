@@ -16,6 +16,7 @@ MIT-licensed.
 | [canto](https://github.com/naivestud/canto) | Zero-shot text-to-speech over a neural audio codec: discrete acoustic tokens, a decoder-only acoustic-token language model, a neural vocoder, and a voice-cloning CLI. |
 | [auricle](https://github.com/naivestud/auricle) | Streaming ASR, audio captioning and speech QA over a whisper-style encoder with pluggable LLM backends, plus a WER/CER evaluation suite. |
 | [diapason](https://github.com/naivestud/diapason) | Reproducible evaluation harness for audio language models: ASR, sound-event detection and audio QA benchmarks with Markdown/JSON report generation. |
+| [roomkit](https://github.com/naivestud/roomkit) | Speech enhancement and room acoustics toolkit: denoising, dereverberation, VAD and speaker diarization |
 
 > **Scope note:** these projects deliver architecture, pipelines, and
 > evaluation tooling — fully functional and tested — rather than pretrained
