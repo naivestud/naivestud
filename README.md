@@ -1,4 +1,3 @@
-# Chen Ze
 
 Speech and audio machine learning — text-to-speech, speech recognition, audio
 language models, and the evaluation harnesses that hold them to account.
